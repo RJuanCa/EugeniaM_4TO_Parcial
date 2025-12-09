@@ -1,0 +1,75 @@
+:root {
+	--primary-color: #358da8;
+	--background-color: #f9f5f0;
+	--dark-color: #151515;
+}
+
+.boton-back {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background-color: #358da8;
+    color: #000;
+    padding: 10px 18px;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+.boton-back:hover {
+    background-color: #ff9fce;
+    transform: scale(1.05);
+}
+
+
+/*************usuario**************/
+.container {
+    background-image: url(imgg/home_PORTADA_PANADERIA_2048x.webp);    /* imagen de fondo*/
+    display:flex;                               /*modifica de representación de elemento*/
+    align-items: center;                               /*Alinea los elementos hijos verticalmente */
+    justify-content: center;                           /*Alinea los elementos hijos horizontalmente*/
+    height: 99vh;                                     /*altura del contenedor*/
+   
+}
+
+.form {
+    text-align: center;                                 /*alineacion de texto*/
+    width: 300px;                                       /*ancho de form*/
+    padding: 3rem;                                      /*relleno alrededor de form*/
+    background-color: var(--primary-color);             /*color de relleno*/
+}
+
+h1 {
+    margin-bottom: 1rem;                                /*espacio debajo del título*/
+}
+
+.form input {
+    display: block;                                
+    width: 100%;                                       /*ancho*/
+    padding: .5rem;                                    /*relleno dentro del campo*/
+    margin: auto;                                      /*Centra elementos de horizontalmente*/
+    margin-bottom: 10px;                               /*margen inferior entre cada campo*/
+}
+
+.form input[type="submit"] {
+    width: 100%;                                       /*ancho */
+    padding: .5rem;                                    /*relleno*/
+    cursor: pointer;
+    background-color: var(--background-color);         /*relleno del campo*/
+    border: none;                                      /* borde*/
+    color: var(--dark-color);                          /*color texto*/
+    
+}
+
+.form a {
+    display: block;
+    margin: auto;
+    margin-bottom: 1rem;                               /*margen inferior*/
+    width: 150px;                                      /*ancho*/
+    font-size: 1.3rem;                                 /*tamaño de letra*/
+    cursor: pointer;
+    text-decoration: underline;                       /*subrayado*/
+
+}
